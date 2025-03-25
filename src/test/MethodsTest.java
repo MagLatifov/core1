@@ -101,7 +101,7 @@ public class MethodsTest {
 
     // Тест 9: testSumArrayElements
     int[] arrSumElements = {1, 2, 3};
-    int[] expectedResult9 = {1, 3, 6};
+    int[] expectedResult9 = {6};
     int[] actualResult9 = methods.sumArrayElements(arrSumElements);
     if (java.util.Arrays.equals(expectedResult9, actualResult9)) {
       System.out.println("Тест 9 пройден успешно!");

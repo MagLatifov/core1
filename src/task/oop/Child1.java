@@ -1,23 +1,35 @@
 package task.oop;
+import static java.lang.Integer.parseInt;
 
-public class Child1 {
+public class Child1 extends Parent {
 
+  @Override
   public int sumOfTwoNumbers(int a, int b) {
-    return 0;
+    return a*b;
   }
 
+  @Override
   public int sumOfStringAndNumber(String str, int num) {
-    return 0;
+    int chislo = parseInt(str);
+    int sum = (chislo + num)*2;
+    return sum;
   }
 
+  @Override
   public String returnString(String str) {
-    return null;
+    return String.valueOf(str.charAt(0));
   }
 
   public void printParent() {
+    System.out.println("I am Child1");
   }
 
   public String concatenateStrings(String str1, String str2) {
-    return null;
+    String sumOfStrings=str1 + str2;
+    String FinalSumOfStrings = "";
+    for(int i=0;i<sumOfStrings.length()/2;i++){
+      FinalSumOfStrings += sumOfStrings.charAt(i);
+    }
+    return FinalSumOfStrings;
   }
 }

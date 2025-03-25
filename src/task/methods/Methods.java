@@ -1,78 +1,138 @@
 package task.methods;
+import static java.lang.Integer.parseInt;
 
 public class Methods {
 
   public String stringToLowerCase(String str) {
-    return null;
+    return str.toLowerCase();
   }
 
   public int sumOfTwoNumbers(int a, int b) {
-    return 0;
+    return a+b;
   }
 
   public String sumOfTwoStrings(String a, String b) {
-    return null;
+    return a+b;
   }
 
   public String sumOfStringAndNumber(String str, int num) {
-    return null;
+    int chislo = parseInt(str);
+    int sum = chislo + num;
+    return String.valueOf(sum);
   }
 
   public boolean compareStringNumberWithInt(String str, int num) {
-    return false;
+    int strch = parseInt(str);
+    if(strch>num){
+      return false;
+    }
+    else{
+      return true;
+    }
   }
 
   public boolean checkBooleans(boolean a, boolean b) {
-    return false;
+    if(a==true||b==true){
+      return true;
+    }
+    else{
+      return false;
+    }
   }
 
   public boolean isEven(int num) {
-    return false;
+    if(num%2==0){
+      return true;
+    }
+    else{
+      return false;
+    }
   }
 
   public String checkArrayEvenOdd(int[] arr) {
-    return null;
+    int sumchet = 0;
+    int sumnechet = 0;
+    for(int i=0; i<arr.length-1; i++){
+      if(arr[i]%2 == 0){
+        sumchet=sumchet + 1;
+      }
+      else{
+        sumnechet=sumnechet+1;
+      }
+    }
+    if(sumchet>0 & sumnechet>0){
+      return "Массив четных и нечетных чисел";
+    }
+    else if (sumchet>0 & sumnechet==0) {
+      return "Массив четных чисел";
+    }
+    else{
+      return "Массив нечетных чисел";
+    }
   }
 
   public int[] sumArrayElements(int[] arr) {
-    return null;
+    int[] summ={0};
+    for (int i = 0; i < arr.length; i++) {
+      summ[0] = summ[0] + arr[i];
+    }
+    return summ;
   }
 
   public int sumArray(int[] arr) {
-    return 0;
+    int subnumbers = 0;
+    for(int i=0;i<=arr.length-1;i++){
+      subnumbers = subnumbers+arr[i];
+    }
+    return subnumbers;
   }
 
   public int ageInMonths(int years) {
-    return 0;
+    int months = years * 12;
+    return months;
   }
 
   public int ageInMinutes(int years) {
-    return 0;
+    int minutes = years*525600;
+    return minutes;
   }
 
   public int ageInHours(int years) {
-    return 0;
+    int hours = years*8760;
+    return hours;
   }
 
   public boolean areNamesEqual(String name1, String name2) {
-    return false;
+    name1=name1.toUpperCase();
+    name2=name2.toUpperCase();
+    return name1.equals(name2);
   }
 
   public int getLastElement(int[] arr) {
-    return 0;
+    return arr[arr.length-1];
   }
 
   public int countLetterA(String str) {
-    return 0;
+    str = str.toUpperCase();
+    int k=0;
+    String arr[] = str.split("");
+    for(int i = 0; i<str.length();i++){
+      if(arr[i].equals("A")){
+        k+=1;
+      }
+    }
+    return k;
   }
 
   private int wallet = 1000;
 
   public String withdraw(int amount) {
-    return null;
+    return "Остаток в кошельке: "+deposit(amount);
   }
 
-  public String deposit(int amount) {
-    return null;
+  public int deposit(int amount) {
+    int money = wallet-amount;
+
+    return money;
   }
 }
