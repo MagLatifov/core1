@@ -1,15 +1,15 @@
 package task.oop;
 
-public class Circle {
+public class Circle extends Figure {
 
-  private double radius;
+  private final double radius;
 
   public Circle(String name, double radius) {
-    super();
+    super(name);
     this.radius = radius;
   }
 
   public double calculateArea() {
-    return 0;
+    return Math.PI * Math.pow(radius,2);
   }
 }
